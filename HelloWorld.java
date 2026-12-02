@@ -23,5 +23,10 @@ public class HelloWorld {
         int difference = b - a;
         
         System.out.println("Difference of " + b + " and " + a + " is: " + difference);
+
+        System.out.println("Performing multiplication operation...");
+
+        int product = a * b;
+        System.out.println("Product of " + a + " and " + b + " is: " + product);
     }
 }
