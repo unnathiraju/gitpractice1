@@ -12,6 +12,8 @@ public class HelloWorld {
         int b = 20;
         int sum = a + b;
 
+        System.out.println("Performing addition operation...");
+
         System.out.println("Sum of " + a + " and " + b + " is: " + sum);
     }
 }
