@@ -19,17 +19,14 @@ public class HelloWorld {
         System.out.println("Sum of " + a + " and " + b + " is: " + sum);
 
         System.out.println("Performing subtraction operation...");
+
         int difference = b - a;
+        
         System.out.println("Difference of " + b + " and " + a + " is: " + difference);
 
-
         System.out.println("Performing multiplication operation...");
+
         int product = a * b;
         System.out.println("Product of " + a + " and " + b + " is: " + product);
-
-
-        System.out.println("Performing division operation...");
-        int quotient = b / a;
-        System.out.println("Quotient of " + b + " and " + a + " is: " + quotient);
     }
 }
