@@ -2,7 +2,7 @@ Git Configuration
 
 1. Setup Git by following the below steps.
 
-2. Generate a new SSH key (if needed)
+2. Generate a new SSH key (if needed) - Using cmd
 
 ssh-keygen -t ed25519 -C "unnathiraju2508@gmail.com"
 
@@ -17,12 +17,11 @@ Optionally set a passphrase.
 
 Git Bash (Windows):
 
-Shell
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
 
-4. Copy the public key
-Shell
+4. Copy the public key - Copy key to the file
+
 cat ~/.ssh/id_ed25519.pub
 
 Copy the entire output, which looks like:
