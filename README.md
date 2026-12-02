@@ -57,3 +57,9 @@ Git Commit
 2. Commit the Changes
 3. Push the changes
 
+https://github.com/unnathiraju/gitpractice1/pull/1/changes
+
+git cherry-pick 53033ed369c15fd5f45a480cdf7e1f106cde0cbf
+
+git revert a2a357bb9dc818318f3378abc6203a13ad97edcb     
+
